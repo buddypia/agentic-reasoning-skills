@@ -1,5 +1,7 @@
 <h1 align="center">🧠 agentic-reasoning-skills</h1>
 
+> **This project has moved.** The maintained versions of these skills live in [buddypia/agent-skills](https://github.com/buddypia/agent-skills) as `multi-llm-debate`, `multi-llm-reflection` and `multi-llm-recursive-meta-cognition`.
+
 <p align="center">
   <strong>Orchestrate multiple LLMs using cognitive thinking patterns</strong>
 </p>

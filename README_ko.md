@@ -1,5 +1,7 @@
 <h1 align="center">🧠 agentic-reasoning-skills</h1>
 
+> **이 프로젝트는 옮겨졌습니다.** 관리 중인 버전은 [buddypia/agent-skills](https://github.com/buddypia/agent-skills)의 `multi-llm-debate`, `multi-llm-reflection`, `multi-llm-recursive-meta-cognition`입니다.
+
 <p align="center">
   <strong>인지 사고 패턴으로 여러 LLM을 오케스트레이션</strong>
 </p>

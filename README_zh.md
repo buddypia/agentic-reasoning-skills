@@ -1,5 +1,7 @@
 <h1 align="center">🧠 agentic-reasoning-skills</h1>
 
+> **本项目已迁移。** 持续维护的版本位于 [buddypia/agent-skills](https://github.com/buddypia/agent-skills)，名称为 `multi-llm-debate`、`multi-llm-reflection` 和 `multi-llm-recursive-meta-cognition`。
+
 <p align="center">
   <strong>通过认知思维模式编排多个大语言模型</strong>
 </p>
